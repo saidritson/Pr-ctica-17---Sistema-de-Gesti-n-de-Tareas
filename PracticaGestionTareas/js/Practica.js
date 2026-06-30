@@ -13,6 +13,8 @@ INSTRUCCIONES GENERALES:
 6. NO USAR INTELIGENCIA ARTIFICIAL.
 */
 
+// Author: SAID ROEL CHAVEZ LUZANIA 252168
+
 
 // =====================================
 // 1. Arreglo inicial de tareas
